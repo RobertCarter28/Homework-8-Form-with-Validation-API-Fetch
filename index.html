@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+    <p>Please complete all required fields.</p>
+
+    <form id="contactForm" novalidate>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" required>
+      <span class="error" id="emailError"></span>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" required>
+      <span class="error" id="phoneError"></span>
+
+      <label for="message">Message</label>
+      <textarea id="message" required></textarea>
+      <span class="error" id="messageError"></span>
+
+      <button type="submit">Submit</button>
+
+      <p id="status" role="alert"></p>
+    </form>
+
+    <h2>Public API Demo</h2>
+    <p id="apiResult" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
